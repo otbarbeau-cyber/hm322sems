@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+    <div class="">
+        <div class="logo">SEMS • Hilton Hotels</div>
+        <nav>
+            <a href="index.html"           class="<!--home-active-->">Home</a>
+            <a href="sems-overview.html"  class="<!--sems-active-->">SEMS Overview</a>
+            <a href="need-solution.html"  class="<!--need-active-->">Need &amp; Solution</a>
+            <a href="dashboard.html"      class="<!--dash-active-->">Dashboard</a>
+            <a href="case-studies.html"   class="<!--case-active-->">Case Studies</a>
+            <a href="cost-benefit.html"   class="<!--cost-active-->">Cost–Benefit</a>
+            <a href="sop.html"            class="<!--sop-active-->">SOP</a>
+            <a href="implementation.html" class="<!--impl-active-->">Implementation</a>
+            <a href="blog.html"           class="<!--blog-active-->">Blog</a>
+            <a href="contact.html"        class="<!--contact-active-->">Contact</a>
+            <a href="team.html"           class="<!--team-active-->">Team</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <section>
+        <h1>Energy Performance Dashboard</h1>
+        <p>
+            The SEMS dashboard visualizes energy performance in real time. This sample view
+            demonstrates how Hilton could track savings at flagship properties.
+        </p>
+    </section>
+
+    <section>
+        <h2>Select a Property</h2>
+        <div class="card">
+            <div class="card-grid">
+                <button type="button" class="dash-btn" data-property="hawaiian">
+                    Hilton Hawaiian Village
+                </button>
+                <button type="button" class="dash-btn" data-property="waldorf">
+                    Waldorf Astoria NYC
+                </button>
+                <button type="button" class="dash-btn" data-property="resort">
+                    Desert Resort &amp; Spa
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>Sample Dashboard Output</h2>
+        <div class="card">
+            <p id="dash-title" style="font-weight:bold; margin-top:0;">
+                Select a property to view the sample trend.
+            </p>
+            <div id="bars">
+            </div>
+            <p id="dash-summary" style="margin-top:0.6rem;">
+                This demo compares current usage to last year (100% = last year’s total).
+            </p>
+        </div>
+    </section>
+</main>
+
+
+
+<footer>
+    © 2025 Choate, Boreen, Liu, Barbeau. All Rights Reserved. HM 322 – Hospitality Technology Trends • Smart Energy Management Systems (SEMS) for Hilton Hotels
+</footer>
+<script src="main.js"></script>
+
+</body>
+</html>
